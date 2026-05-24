@@ -11,8 +11,18 @@ export const sendEmail = async(to, subject, text) => {
                 pass: process.env.MAILTRAP_SMTP_PASS
             }
         })
+
+        const info = await transporter.sendMail({
+            from: "Inngest TMS",
+            to,
+            subject,
+            text        
+        })
+        cosole.log('Message sent:', info.messageId);
+        return info
     }
     catch(error){
-        console.error('Error sending email:', error);
+        console.error('Error sending email:', error.message);
+        throw error
     }
 }
