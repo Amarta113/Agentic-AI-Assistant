@@ -1,0 +1,116 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Dependency directories
+node_modules/
+/.pnp/
+.pnp.js
+
+# Production
+dist/
+build/
+out/
+
+# Next.js
+.next/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+env/
+venv/
+venv.bak/
+.venv/
+venv3/
+pip-log.txt
+pip-delete-this-directory.txt
+pyvenv.cfg
+.mypy_cache/
+.pytest_cache/
+htmlcov/
+coverage/
+coverage.*
+.hypothesis/
+
+# Jupyter
+.ipynb_checkpoints
+
+# IDEs and editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Environment files
+.env.local
+.env.*.local
+.env.production
+.env.test
+
+# Docker
+docker-compose.override.yml
+Dockerfile*
+
+# Terraform
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+terraform.tfvars
+terraform.tfvars.json
+*.tfvars
+
+# macOS
+.AppleDouble
+.LSOverride
+
+# Windows
+ehthumbs.db
+Desktop.ini
+
+# Large model/checkpoint artifacts
+*.ckpt
+*.pth
+*.pt
+*.model
+weights/
+checkpoints/
+logs/
+runs/
+
+# Misc
+*.sqlite3
+*.db
+*.tar
+*.gz
+*.zip
+
+# Ignore local secrets
+secrets.yml
+credentials.json
+api_keys.json
+
+# Lock files (if you prefer to ignore)
+# package-lock.json
+# yarn.lock
